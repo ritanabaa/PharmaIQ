@@ -342,6 +342,18 @@ The project calculates KPIs such as:
 - FDA shortage match count
 
 ---
+## Who Can Benefit From This Type of System?
+
+A system like PharmaIQ can be useful for:
+
+- Pharmaceutical companies that need to monitor product performance and shortage risk
+- Pharmacies that want to track stock, expiry dates, and reorder needs
+- Hospitals and clinics that depend on medicine availability
+- Supply-chain and procurement teams that monitor supplier delays
+- Inventory managers responsible for stock planning
+- Business analysts who need KPI reports and visual insights
+- MIS students or beginners who want to see how databases, analytics, and decision-support systems connect in a realistic business case
+---
 
 ## Business Value
 
