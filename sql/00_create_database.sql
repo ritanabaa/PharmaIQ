@@ -1,0 +1,5 @@
+CREATE DATABASE PharmaIQ;
+GO
+
+USE PharmaIQ;
+GO

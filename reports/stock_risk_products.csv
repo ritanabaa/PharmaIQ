@@ -1,0 +1,1065 @@
+ProductName,CategoryName,StockQuantity,ReorderLevel,StockRisk
+HydraDerm Capsules #1280,Skin Care,5,132,High Risk
+CoughStop Inhaler #1028,Cold and Flu,6,220,High Risk
+Calcium Plus Drops #908,Women Health,7,168,High Risk
+Iron Supplement Cream #716,Women Health,7,216,High Risk
+Cefixime Capsules #305,Antibiotics,7,147,High Risk
+Probiotic 850mg #1099,Digestive Health,7,174,High Risk
+Amoxicillin 10mg #1233,Antibiotics,8,120,High Risk
+Insulin Pen Gel #1833,Diabetes Care,8,219,High Risk
+Allergy Relief 1000mg #492,Respiratory Care,8,115,High Risk
+Omeprazole 250mg #283,Digestive Health,9,115,High Risk
+Insulin Pen Cream #1455,Diabetes Care,9,165,High Risk
+Ciprofloxacin Syrup #1521,Antibiotics,10,169,High Risk
+FluRelief Drops #1301,Cold and Flu,10,151,High Risk
+Amoxicillin Cream #1178,Antibiotics,10,101,High Risk
+Amlodipine Spray #1612,Heart Health,10,108,High Risk
+Probiotic 1000mg #439,Digestive Health,10,131,High Risk
+Stomach Relief Gel #880,Digestive Health,10,197,High Risk
+Cefixime Inhaler #1037,Antibiotics,10,152,High Risk
+Omega 3 850mg #850,Vitamins,11,123,High Risk
+CoughStop 850mg #859,Cold and Flu,11,109,High Risk
+Salbutamol 1000mg #175,Respiratory Care,11,146,High Risk
+BronchoClear Inhaler #1404,Respiratory Care,11,188,High Risk
+Omega 3 250mg #1886,Vitamins,14,195,High Risk
+OptiClean 250mg #349,Eye Care,14,150,High Risk
+Multivitamin Spray #562,Vitamins,14,182,High Risk
+Omega 3 Gel #1639,Vitamins,15,164,High Risk
+Doxycycline Spray #1862,Antibiotics,15,166,High Risk
+Doxycycline Gel #1342,Antibiotics,15,177,High Risk
+Probiotic 500mg #1542,Digestive Health,15,219,High Risk
+Aspirin 250mg #1204,Pain Relief,16,189,High Risk
+Losartan Syrup #1128,Heart Health,16,128,High Risk
+VisionCare 250mg #1997,Eye Care,16,161,High Risk
+Cardio Protect 20mg #1552,Heart Health,18,175,High Risk
+Stomach Relief Drops #1403,Digestive Health,18,125,High Risk
+Zinc Plus Capsules #734,Vitamins,18,124,High Risk
+Nasal Spray Gel #366,Cold and Flu,18,210,High Risk
+Metformin Spray #367,Diabetes Care,18,211,High Risk
+Doxycycline Inhaler #517,Antibiotics,18,139,High Risk
+Metformin Drops #21,Diabetes Care,18,186,High Risk
+Omega 3 Inhaler #563,Vitamins,19,206,High Risk
+Skin Repair Cream 1000mg #851,Skin Care,19,147,High Risk
+Eye Drops 10mg #1130,Eye Care,19,203,High Risk
+Stomach Relief Inhaler #1120,Digestive Health,19,130,High Risk
+Hormone Balance 1000mg #1291,Women Health,20,112,High Risk
+Women Multi Drops #1757,Women Health,20,202,High Risk
+Vitamin D3 Drops #1014,Vitamins,20,219,High Risk
+Anti-Acid Capsules #832,Digestive Health,21,115,High Risk
+Infant Drops 5mg #922,Baby Care,21,166,High Risk
+Diabetic Care Kit Spray #1165,Diabetes Care,22,162,High Risk
+Naproxen Spray #1487,Pain Relief,22,164,High Risk
+Allergy Relief 1000mg #1139,Respiratory Care,23,182,High Risk
+Kids Vitamins Spray #1262,Baby Care,23,200,High Risk
+Folic Acid 20mg #257,Women Health,23,157,High Risk
+Nasal Spray Cream #1230,Cold and Flu,24,182,High Risk
+Diclofenac 10mg #1428,Pain Relief,25,186,High Risk
+Digestive Enzymes Gel #551,Digestive Health,25,176,High Risk
+Dry Eye Gel Capsules #596,Eye Care,26,116,High Risk
+Gliclazide Inhaler #728,Diabetes Care,26,101,High Risk
+Asthma Inhaler 5mg #928,Respiratory Care,26,220,High Risk
+AcneCare Gel Inhaler #1089,Skin Care,27,196,High Risk
+Respira Plus Tablets #1675,Respiratory Care,27,213,High Risk
+Allergy Relief 850mg #1951,Respiratory Care,28,217,High Risk
+Kids Vitamins Inhaler #904,Baby Care,28,201,High Risk
+Diclofenac Gel #546,Pain Relief,28,132,High Risk
+CoughStop 500mg #214,Cold and Flu,28,215,High Risk
+CoughStop 500mg #122,Cold and Flu,29,195,High Risk
+Naproxen Gel #93,Pain Relief,30,167,High Risk
+Cefixime 850mg #767,Antibiotics,30,119,High Risk
+Zinc Plus 1000mg #974,Vitamins,30,192,High Risk
+Omeprazole 250mg #1786,Digestive Health,30,139,High Risk
+Burn Relief Cream #1791,Skin Care,30,119,High Risk
+Digestive Enzymes 500mg #1149,Digestive Health,30,116,High Risk
+Insulin Pen 1000mg #1284,Diabetes Care,31,187,High Risk
+Hormone Balance Syrup #1607,Women Health,31,135,High Risk
+Bisoprolol Drops #1043,Heart Health,31,174,High Risk
+Baby Syrup 20mg #813,Baby Care,32,130,High Risk
+Zinc Plus Spray #135,Vitamins,32,131,High Risk
+ColdMax Syrup Inhaler #395,Cold and Flu,32,132,High Risk
+Metformin Tablets #1226,Diabetes Care,32,141,High Risk
+ColdMax Syrup Spray #1076,Cold and Flu,33,134,High Risk
+Infant Drops Spray #843,Baby Care,34,178,High Risk
+Diabetic Care Kit Gel #796,Diabetes Care,34,134,High Risk
+Metformin Syrup #735,Diabetes Care,34,214,High Risk
+Multivitamin Spray #271,Vitamins,34,142,High Risk
+Paracetamol Tablets #1854,Pain Relief,34,105,High Risk
+Probiotic Capsules #1906,Digestive Health,34,107,High Risk
+Kids Vitamins Spray #1769,Baby Care,35,118,High Risk
+Infant Drops 1000mg #1335,Baby Care,35,161,High Risk
+Insulin Pen Spray #1364,Diabetes Care,35,142,High Risk
+Salbutamol 1000mg #87,Respiratory Care,35,182,High Risk
+AcneCare Gel 5mg #12,Skin Care,35,167,High Risk
+Vitamin D3 10mg #66,Vitamins,35,146,High Risk
+Ibuprofen 20mg #666,Pain Relief,36,183,High Risk
+Multivitamin 1000mg #687,Vitamins,36,129,High Risk
+Eye Drops Gel #1133,Eye Care,36,95,High Risk
+Baby Syrup 850mg #1771,Baby Care,36,146,High Risk
+Calcium Plus Inhaler #1855,Women Health,36,101,High Risk
+Folic Acid 850mg #1995,Women Health,37,177,High Risk
+Atorvastatin Drops #1385,Heart Health,37,184,High Risk
+Baby Syrup Gel #585,Baby Care,37,209,High Risk
+Allergy Relief Gel #1031,Respiratory Care,37,220,High Risk
+Losartan Inhaler #995,Heart Health,37,195,High Risk
+Aspirin 1000mg #969,Pain Relief,38,148,High Risk
+Stomach Relief 1000mg #761,Digestive Health,38,122,High Risk
+Cardio Protect Drops #242,Heart Health,38,106,High Risk
+BronchoClear 250mg #237,Respiratory Care,38,144,High Risk
+Kids Vitamins Gel #443,Baby Care,38,113,High Risk
+Cardio Protect Syrup #1448,Heart Health,38,95,High Risk
+CoughStop Cream #1724,Cold and Flu,38,158,High Risk
+Gliclazide 5mg #1610,Diabetes Care,39,102,High Risk
+Stomach Relief Tablets #1618,Digestive Health,39,128,High Risk
+Throat Relief 10mg #1292,Cold and Flu,39,212,High Risk
+Salbutamol Cream #49,Respiratory Care,39,202,High Risk
+Multivitamin Gel #1051,Vitamins,39,162,High Risk
+Baby Fever Relief Tablets #641,Baby Care,40,211,High Risk
+Metformin 250mg #1188,Diabetes Care,40,195,High Risk
+Throat Relief Capsules #1294,Cold and Flu,41,97,High Risk
+Anti-Acid 1000mg #1296,Digestive Health,41,97,High Risk
+VisionCare Gel #1258,Eye Care,41,175,High Risk
+Asthma Inhaler 1000mg #1362,Respiratory Care,41,198,High Risk
+Dry Eye Gel Syrup #570,Eye Care,41,153,High Risk
+Digestive Enzymes 5mg #101,Digestive Health,41,164,High Risk
+Dry Eye Gel Tablets #727,Eye Care,42,103,High Risk
+Baby Fever Relief Drops #1938,Baby Care,42,181,High Risk
+Paracetamol 850mg #1548,Pain Relief,43,154,High Risk
+Omega 3 250mg #1129,Vitamins,43,157,High Risk
+Amoxicillin Inhaler #80,Antibiotics,43,91,High Risk
+Paracetamol 850mg #191,Pain Relief,43,177,High Risk
+Anti-Acid 10mg #193,Digestive Health,43,156,High Risk
+Paracetamol Inhaler #380,Pain Relief,43,111,High Risk
+Metformin 1000mg #291,Diabetes Care,43,164,High Risk
+Vitamin D3 Gel #324,Vitamins,44,170,High Risk
+Atorvastatin 250mg #338,Heart Health,44,106,High Risk
+Women Multi Gel #211,Women Health,44,158,High Risk
+Amlodipine 5mg #25,Heart Health,44,124,High Risk
+Baby Cream Drops #1625,Baby Care,44,188,High Risk
+Omega 3 1000mg #1585,Vitamins,45,123,High Risk
+Skin Repair Cream Cream #1453,Skin Care,45,114,High Risk
+Insulin Pen 20mg #853,Diabetes Care,45,177,High Risk
+Folic Acid Drops #1038,Women Health,46,123,High Risk
+ColdMax Syrup Spray #642,Cold and Flu,46,117,High Risk
+Atorvastatin Cream #1921,Heart Health,46,100,High Risk
+Gliclazide Syrup #55,Diabetes Care,47,207,High Risk
+Diabetic Care Kit Tablets #276,Diabetes Care,47,178,High Risk
+Dry Eye Gel Syrup #45,Eye Care,48,184,High Risk
+Paracetamol 850mg #862,Pain Relief,48,109,High Risk
+Glucose Strips 10mg #1664,Diabetes Care,48,169,High Risk
+Omega 3 Gel #1748,Vitamins,48,112,High Risk
+Baby Cream Gel #1414,Baby Care,48,146,High Risk
+Dry Eye Gel 850mg #1523,Eye Care,48,200,High Risk
+Baby Fever Relief 850mg #1472,Baby Care,49,174,High Risk
+CoughStop Gel #1653,Cold and Flu,49,117,High Risk
+Omega 3 Drops #1628,Vitamins,49,178,High Risk
+Cardio Protect 20mg #1782,Heart Health,49,114,High Risk
+Baby Cream 500mg #698,Baby Care,49,138,High Risk
+Skin Repair Cream Inhaler #205,Skin Care,49,81,High Risk
+OptiClean 1000mg #173,Eye Care,49,215,High Risk
+Losartan Drops #1232,Heart Health,50,120,High Risk
+Dry Eye Gel Spray #1369,Eye Care,51,168,High Risk
+Respira Plus 500mg #1865,Respiratory Care,51,146,High Risk
+Folic Acid Tablets #1969,Women Health,51,205,High Risk
+Azithromycin Gel #180,Antibiotics,51,83,High Risk
+Salbutamol Gel #274,Respiratory Care,51,177,High Risk
+Vitamin D3 500mg #385,Vitamins,51,178,High Risk
+Vitamin D3 Syrup #946,Vitamins,51,168,High Risk
+Baby Fever Relief 250mg #1056,Baby Care,52,94,High Risk
+Paracetamol 850mg #829,Pain Relief,52,83,High Risk
+Cardio Protect 10mg #501,Heart Health,52,213,High Risk
+FluRelief 10mg #502,Cold and Flu,53,167,High Risk
+Hormone Balance 250mg #1311,Women Health,53,98,High Risk
+Doxycycline Tablets #1378,Antibiotics,54,148,High Risk
+Anti-Acid 500mg #1067,Digestive Health,54,137,High Risk
+Ciprofloxacin Drops #660,Antibiotics,54,162,High Risk
+Cardio Protect Gel #882,Heart Health,55,119,High Risk
+Anti-Redness Drops 1000mg #306,Eye Care,55,193,High Risk
+Insulin Pen 250mg #345,Diabetes Care,56,205,High Risk
+Allergy Relief Spray #152,Respiratory Care,56,162,High Risk
+Kids Vitamins 250mg #864,Baby Care,56,218,High Risk
+Amoxicillin Inhaler #1012,Antibiotics,56,151,High Risk
+Vitamin D3 Spray #1330,Vitamins,56,135,High Risk
+Gliclazide 10mg #1259,Diabetes Care,56,141,High Risk
+Cardio Protect Cream #1090,Heart Health,57,176,High Risk
+Hormone Balance 5mg #1171,Women Health,57,114,High Risk
+Insulin Pen Gel #1381,Diabetes Care,57,215,High Risk
+Allergy Relief Capsules #1515,Respiratory Care,57,105,High Risk
+Folic Acid Inhaler #1874,Women Health,57,138,High Risk
+Cardio Protect 850mg #1633,Heart Health,57,117,High Risk
+Ibuprofen Drops #935,Pain Relief,57,172,High Risk
+Atorvastatin 20mg #527,Heart Health,57,139,High Risk
+Salbutamol Inhaler #406,Respiratory Care,57,81,High Risk
+Probiotic Tablets #352,Digestive Health,58,145,High Risk
+Anti-Acid Inhaler #8,Digestive Health,58,109,High Risk
+Vitamin D3 1000mg #713,Vitamins,58,142,High Risk
+Amoxicillin 1000mg #1821,Antibiotics,58,153,High Risk
+Hormone Balance Gel #1520,Women Health,59,129,High Risk
+Antiseptic Solution Cream #885,Skin Care,59,163,High Risk
+Atorvastatin 10mg #322,Heart Health,59,140,High Risk
+Women Multi Cream #506,Women Health,59,158,High Risk
+Gliclazide 850mg #610,Diabetes Care,60,178,High Risk
+Eye Drops 10mg #1486,Eye Care,60,178,High Risk
+OptiClean Tablets #1361,Eye Care,60,184,High Risk
+Ciprofloxacin Gel #1436,Antibiotics,60,153,High Risk
+Amoxicillin Tablets #1341,Antibiotics,61,175,High Risk
+ColdMax Syrup Spray #1092,Cold and Flu,61,95,High Risk
+Doxycycline 250mg #1780,Antibiotics,61,139,High Risk
+Metformin 20mg #1884,Diabetes Care,61,187,High Risk
+Metformin Drops #112,Diabetes Care,61,130,High Risk
+Cardio Protect Syrup #431,Heart Health,62,214,High Risk
+Skin Repair Cream Inhaler #303,Skin Care,62,141,High Risk
+Omeprazole Spray #710,Digestive Health,62,132,High Risk
+Metformin 850mg #1055,Diabetes Care,62,121,High Risk
+Doxycycline Drops #1989,Antibiotics,62,141,High Risk
+Diclofenac 250mg #1900,Pain Relief,62,89,High Risk
+Cefixime 850mg #1157,Antibiotics,62,213,High Risk
+Aspirin 850mg #1214,Pain Relief,62,206,High Risk
+Probiotic Drops #1325,Digestive Health,62,180,High Risk
+Naproxen 850mg #1353,Pain Relief,62,206,High Risk
+Ibuprofen 1000mg #1491,Pain Relief,63,191,High Risk
+VisionCare Inhaler #1961,Eye Care,63,189,High Risk
+Salbutamol 1000mg #564,Respiratory Care,63,99,High Risk
+Probiotic Cream #757,Digestive Health,64,191,High Risk
+Baby Syrup Capsules #788,Baby Care,64,215,High Risk
+HydraDerm 10mg #840,Skin Care,64,133,High Risk
+Antiseptic Solution Spray #528,Skin Care,64,148,High Risk
+CoughStop Gel #150,Cold and Flu,64,168,High Risk
+Eye Drops Capsules #1693,Eye Care,64,104,High Risk
+Dry Eye Gel Tablets #1702,Eye Care,64,197,High Risk
+Throat Relief Syrup #1442,Cold and Flu,64,137,High Risk
+ColdMax Syrup Syrup #1182,Cold and Flu,64,157,High Risk
+ColdMax Syrup Cream #390,Cold and Flu,65,110,High Risk
+Doxycycline 500mg #712,Antibiotics,65,219,High Risk
+Azithromycin Gel #1260,Antibiotics,66,201,High Risk
+Metformin 250mg #1421,Diabetes Care,66,99,High Risk
+Stomach Relief 850mg #1876,Digestive Health,66,111,High Risk
+CoughStop 1000mg #1970,Cold and Flu,67,108,High Risk
+ColdMax Syrup 20mg #1987,Cold and Flu,67,145,High Risk
+OptiClean 500mg #1278,Eye Care,67,105,High Risk
+FluRelief Tablets #729,Cold and Flu,67,92,High Risk
+Zinc Plus 850mg #989,Vitamins,67,126,High Risk
+Naproxen Tablets #327,Pain Relief,67,127,High Risk
+Baby Fever Relief Tablets #88,Baby Care,67,158,High Risk
+Insulin Pen Tablets #20,Diabetes Care,67,200,High Risk
+Ibuprofen Tablets #229,Pain Relief,67,189,High Risk
+Kids Vitamins Gel #856,Baby Care,68,122,High Risk
+Cefixime 1000mg #1465,Antibiotics,68,115,High Risk
+Baby Fever Relief Drops #1960,Baby Care,68,144,High Risk
+Baby Fever Relief 250mg #1842,Baby Care,68,205,High Risk
+Kids Vitamins 850mg #1764,Baby Care,68,125,High Risk
+Anti-Acid 5mg #1850,Digestive Health,69,122,High Risk
+Kids Vitamins 5mg #858,Baby Care,69,176,High Risk
+Diabetic Care Kit Capsules #450,Diabetes Care,69,139,High Risk
+Azithromycin Tablets #1007,Antibiotics,70,197,High Risk
+Digestive Enzymes Inhaler #1885,Digestive Health,70,167,High Risk
+Insulin Pen 500mg #1528,Diabetes Care,70,147,High Risk
+Dry Eye Gel 1000mg #1601,Eye Care,70,182,High Risk
+Hormone Balance 5mg #1243,Women Health,70,135,High Risk
+Bisoprolol 20mg #1161,Heart Health,70,175,High Risk
+CoughStop Gel #239,Cold and Flu,71,163,High Risk
+Kids Vitamins Spray #94,Baby Care,72,143,High Risk
+Baby Syrup Drops #296,Baby Care,72,119,High Risk
+Throat Relief 10mg #1009,Cold and Flu,72,212,High Risk
+Probiotic Spray #1020,Digestive Health,72,166,High Risk
+Metformin 10mg #781,Diabetes Care,72,174,High Risk
+VisionCare Inhaler #1575,Eye Care,72,138,High Risk
+Doxycycline Syrup #1583,Antibiotics,72,125,High Risk
+AcneCare Gel 1000mg #1351,Skin Care,72,118,High Risk
+FluRelief Inhaler #1352,Cold and Flu,72,121,High Risk
+Folic Acid Tablets #1966,Women Health,72,168,High Risk
+Diclofenac Drops #1971,Pain Relief,73,112,High Risk
+Diclofenac 5mg #1860,Pain Relief,73,111,High Risk
+Baby Fever Relief Inhaler #1153,Baby Care,73,125,High Risk
+Folic Acid Gel #705,Women Health,73,219,High Risk
+Cardio Protect 1000mg #999,Heart Health,73,152,High Risk
+Glucose Strips 250mg #808,Diabetes Care,73,75,High Risk
+Respira Plus Gel #441,Respiratory Care,73,107,High Risk
+CoughStop Gel #268,Cold and Flu,73,166,High Risk
+Anti-Redness Drops Inhaler #241,Eye Care,74,105,High Risk
+Dry Eye Gel Syrup #79,Eye Care,74,164,High Risk
+Insulin Pen 850mg #488,Diabetes Care,74,189,High Risk
+Omeprazole 1000mg #1015,Digestive Health,74,132,High Risk
+Folic Acid 250mg #920,Women Health,75,188,High Risk
+Gliclazide 5mg #560,Diabetes Care,75,75,High Risk
+Paracetamol 5mg #1288,Pain Relief,75,102,High Risk
+Infant Drops 850mg #1547,Baby Care,75,150,High Risk
+Hormone Balance Tablets #1384,Women Health,76,207,High Risk
+Insulin Pen Inhaler #1439,Diabetes Care,76,171,High Risk
+Antiseptic Solution 1000mg #1217,Skin Care,76,145,High Risk
+Cefixime Inhaler #1125,Antibiotics,76,110,High Risk
+Atorvastatin Drops #1651,Heart Health,76,210,High Risk
+Digestive Enzymes 5mg #469,Digestive Health,76,157,High Risk
+Women Multi 500mg #6,Women Health,76,158,High Risk
+Anti-Acid Drops #151,Digestive Health,77,199,High Risk
+Insulin Pen 10mg #227,Diabetes Care,77,148,High Risk
+Azithromycin Tablets #207,Antibiotics,77,93,High Risk
+Multivitamin 10mg #383,Vitamins,77,127,High Risk
+Diclofenac Capsules #1984,Pain Relief,77,161,High Risk
+Burn Relief Spray #1298,Skin Care,77,173,High Risk
+Allergy Relief 1000mg #1319,Respiratory Care,77,213,High Risk
+Diabetic Care Kit Tablets #1237,Diabetes Care,77,105,High Risk
+Digestive Enzymes 850mg #1283,Digestive Health,78,136,High Risk
+Glucose Strips Cream #1203,Diabetes Care,78,127,High Risk
+Naproxen Inhaler #1155,Pain Relief,78,141,High Risk
+Atorvastatin Cream #1638,Heart Health,78,162,High Risk
+Aspirin 850mg #1767,Pain Relief,78,125,High Risk
+Eye Drops 250mg #187,Eye Care,78,168,High Risk
+Hormone Balance 20mg #99,Women Health,78,186,High Risk
+Kids Vitamins 20mg #549,Baby Care,78,180,High Risk
+Paracetamol Capsules #625,Pain Relief,78,112,High Risk
+Women Multi Cream #615,Women Health,79,182,High Risk
+Probiotic 500mg #797,Digestive Health,79,84,High Risk
+Allergy Relief Spray #364,Respiratory Care,79,140,High Risk
+Cardio Protect 1000mg #1615,Heart Health,79,128,High Risk
+Cefixime 500mg #1649,Antibiotics,79,180,High Risk
+Kids Vitamins Inhaler #1152,Baby Care,79,196,High Risk
+Ciprofloxacin Gel #1338,Antibiotics,79,128,High Risk
+Kids Vitamins 1000mg #1751,Baby Care,80,123,High Risk
+Dry Eye Gel Drops #362,Eye Care,80,133,High Risk
+Ibuprofen Tablets #232,Pain Relief,80,119,High Risk
+Cefixime Tablets #933,Antibiotics,80,86,High Risk
+Zinc Plus 20mg #912,Vitamins,81,120,High Risk
+Azithromycin 1000mg #70,Antibiotics,81,104,High Risk
+Hormone Balance Spray #1621,Women Health,81,91,High Risk
+Atorvastatin Capsules #1336,Heart Health,81,205,High Risk
+Probiotic 1000mg #1279,Digestive Health,81,172,High Risk
+Ciprofloxacin Spray #1127,Antibiotics,81,205,High Risk
+OptiClean Gel #1359,Eye Care,81,121,High Risk
+Dry Eye Gel Tablets #752,Eye Care,82,111,High Risk
+Women Multi Spray #890,Women Health,83,100,High Risk
+Throat Relief 20mg #1071,Cold and Flu,83,209,High Risk
+Multivitamin Tablets #1287,Vitamins,83,154,High Risk
+Gliclazide Syrup #1713,Diabetes Care,83,128,High Risk
+AcneCare Gel 5mg #1773,Skin Care,84,123,High Risk
+Metformin Spray #2000,Diabetes Care,84,97,High Risk
+FluRelief 850mg #750,Cold and Flu,84,135,High Risk
+Doxycycline 850mg #480,Antibiotics,84,129,High Risk
+Gliclazide Capsules #541,Diabetes Care,85,150,High Risk
+Dry Eye Gel 5mg #418,Eye Care,85,102,High Risk
+Azithromycin Syrup #396,Antibiotics,85,176,High Risk
+AcneCare Gel Capsules #997,Skin Care,85,93,High Risk
+Insulin Pen Spray #923,Diabetes Care,85,115,High Risk
+Omeprazole 500mg #817,Digestive Health,85,213,High Risk
+Iron Supplement Inhaler #1894,Women Health,85,200,High Risk
+Infant Drops Tablets #1151,Baby Care,85,172,High Risk
+Women Multi Cream #1387,Women Health,85,177,High Risk
+Anti-Redness Drops 850mg #1444,Eye Care,85,177,High Risk
+FluRelief Syrup #1447,Cold and Flu,85,113,High Risk
+HydraDerm 1000mg #1406,Skin Care,85,178,High Risk
+Calcium Plus 250mg #1483,Women Health,86,144,High Risk
+Baby Fever Relief Syrup #1990,Baby Care,86,100,High Risk
+Aspirin 1000mg #1758,Pain Relief,86,138,High Risk
+Atorvastatin 5mg #656,Heart Health,86,119,High Risk
+ColdMax Syrup 250mg #586,Cold and Flu,86,116,High Risk
+Azithromycin 5mg #247,Antibiotics,86,146,High Risk
+Cardio Protect Tablets #254,Heart Health,86,137,High Risk
+CoughStop Gel #134,Cold and Flu,88,131,High Risk
+Ibuprofen Spray #1462,Pain Relief,88,158,High Risk
+Amlodipine Syrup #1527,Heart Health,88,98,High Risk
+ColdMax Syrup 850mg #1198,Cold and Flu,88,138,High Risk
+Women Multi Spray #1289,Women Health,88,171,High Risk
+Omega 3 500mg #1196,Vitamins,89,173,High Risk
+Women Multi 1000mg #1982,Women Health,89,139,High Risk
+CoughStop Inhaler #1942,Cold and Flu,89,201,High Risk
+Folic Acid Drops #259,Women Health,89,201,High Risk
+Women Multi 10mg #393,Women Health,89,171,High Risk
+Omeprazole 10mg #732,Digestive Health,89,120,High Risk
+Anti-Redness Drops Gel #826,Eye Care,89,120,High Risk
+Gliclazide 250mg #783,Diabetes Care,90,157,High Risk
+Ciprofloxacin 1000mg #413,Antibiotics,90,91,High Risk
+VisionCare 500mg #1868,Eye Care,90,138,High Risk
+Ibuprofen Drops #1544,Pain Relief,90,202,High Risk
+Losartan Capsules #1827,Heart Health,91,189,High Risk
+Baby Cream Syrup #1660,Baby Care,91,172,High Risk
+Glucose Strips Inhaler #65,Diabetes Care,91,103,High Risk
+Dry Eye Gel Inhaler #896,Eye Care,91,147,High Risk
+Throat Relief 5mg #1079,Cold and Flu,91,124,High Risk
+Ciprofloxacin Drops #738,Antibiotics,92,130,High Risk
+Azithromycin Gel #1620,Antibiotics,92,110,High Risk
+Multivitamin 10mg #1825,Vitamins,92,168,High Risk
+Vitamin D3 Cream #1835,Vitamins,92,129,High Risk
+HydraDerm Cream #1845,Skin Care,93,122,High Risk
+BronchoClear Gel #1882,Respiratory Care,93,116,High Risk
+Skin Repair Cream Inhaler #774,Skin Care,93,213,High Risk
+AcneCare Gel Tablets #216,Skin Care,93,189,High Risk
+BronchoClear Capsules #321,Respiratory Care,93,216,High Risk
+Metformin 850mg #290,Diabetes Care,94,154,High Risk
+Allergy Relief Capsules #278,Respiratory Care,94,169,High Risk
+Diclofenac 1000mg #446,Pain Relief,94,175,High Risk
+Baby Cream 20mg #262,Baby Care,94,160,High Risk
+Salbutamol 20mg #179,Respiratory Care,94,160,High Risk
+Zinc Plus Drops #82,Vitamins,94,152,High Risk
+HydraDerm Capsules #1609,Skin Care,94,138,High Risk
+Glucose Strips 20mg #1215,Diabetes Care,95,174,High Risk
+Asthma Inhaler Cream #1088,Respiratory Care,95,154,High Risk
+Stomach Relief Cream #1981,Digestive Health,95,130,High Risk
+Respira Plus Cream #123,Respiratory Care,95,211,High Risk
+Amlodipine Drops #43,Heart Health,95,104,High Risk
+Antiseptic Solution Drops #510,Skin Care,95,215,High Risk
+Stomach Relief Tablets #1018,Digestive Health,95,216,High Risk
+Bisoprolol Gel #927,Heart Health,95,173,High Risk
+Cardio Protect 20mg #688,Heart Health,96,160,High Risk
+ColdMax Syrup Syrup #1907,Cold and Flu,96,130,High Risk
+Antiseptic Solution Cream #1798,Skin Care,96,166,High Risk
+Hormone Balance Syrup #1103,Women Health,96,169,High Risk
+Zinc Plus 500mg #1696,Vitamins,97,139,High Risk
+Bisoprolol 500mg #769,Heart Health,97,180,High Risk
+CoughStop 20mg #812,Cold and Flu,97,166,High Risk
+Skin Repair Cream 10mg #1077,Skin Care,97,126,High Risk
+Nasal Spray 10mg #968,Cold and Flu,98,132,High Risk
+Salbutamol Inhaler #681,Respiratory Care,98,189,High Risk
+Azithromycin Inhaler #188,Antibiotics,98,105,High Risk
+Skin Repair Cream Inhaler #634,Skin Care,99,138,High Risk
+Cardio Protect Gel #592,Heart Health,99,114,High Risk
+Antiseptic Solution Gel #744,Skin Care,99,178,High Risk
+Baby Syrup 500mg #1760,Baby Care,99,128,High Risk
+Vitamin C 850mg #794,Vitamins,100,128,High Risk
+Diclofenac 850mg #661,Pain Relief,100,101,High Risk
+Aspirin Syrup #883,Pain Relief,100,149,High Risk
+Baby Cream 5mg #377,Baby Care,100,133,High Risk
+HydraDerm 5mg #486,Skin Care,101,128,High Risk
+Bisoprolol 500mg #1180,Heart Health,101,137,High Risk
+VisionCare Spray #1334,Eye Care,101,131,High Risk
+Multivitamin Capsules #1224,Vitamins,102,124,High Risk
+Diclofenac Cream #1608,Pain Relief,102,116,High Risk
+Dry Eye Gel 850mg #1745,Eye Care,102,215,High Risk
+Azithromycin Cream #941,Antibiotics,102,121,High Risk
+Infant Drops Spray #726,Baby Care,102,116,High Risk
+Doxycycline Inhaler #599,Antibiotics,103,130,High Risk
+Cardio Protect Syrup #809,Heart Health,103,125,High Risk
+Allergy Relief 250mg #979,Respiratory Care,103,118,High Risk
+Vitamin D3 850mg #421,Vitamins,103,118,High Risk
+Cefixime Capsules #190,Antibiotics,103,105,High Risk
+Antiseptic Solution Tablets #92,Skin Care,103,184,High Risk
+Cefixime 20mg #1738,Antibiotics,103,175,High Risk
+Paracetamol Tablets #1692,Pain Relief,103,218,High Risk
+Burn Relief Syrup #53,Skin Care,104,215,High Risk
+Vitamin D3 Syrup #909,Vitamins,104,175,High Risk
+Omeprazole Drops #804,Digestive Health,105,168,High Risk
+Asthma Inhaler Drops #657,Respiratory Care,105,152,High Risk
+Asthma Inhaler 5mg #1932,Respiratory Care,105,158,High Risk
+Diclofenac 850mg #1434,Pain Relief,105,120,High Risk
+Azithromycin 500mg #1095,Antibiotics,105,107,High Risk
+Gliclazide 500mg #1963,Diabetes Care,106,111,High Risk
+Calcium Plus 500mg #420,Women Health,106,205,High Risk
+Azithromycin 10mg #453,Antibiotics,107,178,High Risk
+HydraDerm Tablets #536,Skin Care,107,179,High Risk
+Aspirin Syrup #118,Pain Relief,107,154,High Risk
+Insulin Pen Tablets #633,Diabetes Care,107,110,High Risk
+Burn Relief Drops #686,Skin Care,107,188,High Risk
+Infant Drops Inhaler #1954,Baby Care,107,187,High Risk
+Hormone Balance Gel #1708,Women Health,107,123,High Risk
+Eye Drops Syrup #1704,Eye Care,108,187,High Risk
+Vitamin D3 500mg #1959,Vitamins,108,146,High Risk
+Baby Syrup Drops #1968,Baby Care,108,124,High Risk
+Eye Drops Capsules #1555,Eye Care,108,204,High Risk
+Naproxen Drops #61,Pain Relief,108,125,High Risk
+Calcium Plus Spray #389,Women Health,108,112,High Risk
+Stomach Relief Gel #1463,Digestive Health,109,128,High Risk
+Kids Vitamins 10mg #1418,Baby Care,109,190,High Risk
+Glucose Strips Tablets #1145,Diabetes Care,109,146,High Risk
+Folic Acid 500mg #1762,Women Health,109,159,High Risk
+Anti-Acid 250mg #301,Digestive Health,110,112,High Risk
+Women Multi Tablets #174,Women Health,110,171,High Risk
+Probiotic 850mg #636,Digestive Health,110,161,High Risk
+Cardio Protect Spray #1023,Heart Health,110,152,High Risk
+CoughStop Spray #662,Cold and Flu,111,202,High Risk
+Insulin Pen Capsules #226,Diabetes Care,111,171,High Risk
+Aspirin Syrup #129,Pain Relief,111,134,High Risk
+Probiotic 1000mg #284,Digestive Health,111,115,High Risk
+Skin Repair Cream 20mg #1557,Skin Care,111,156,High Risk
+Probiotic Capsules #1597,Digestive Health,111,155,High Risk
+FluRelief Drops #1256,Cold and Flu,112,152,High Risk
+Doxycycline Gel #399,Antibiotics,112,177,High Risk
+Ciprofloxacin Syrup #384,Antibiotics,112,183,High Risk
+OptiClean 250mg #54,Eye Care,112,168,High Risk
+HydraDerm Cream #240,Skin Care,112,113,High Risk
+Cefixime 500mg #269,Antibiotics,112,176,High Risk
+VisionCare Capsules #986,Eye Care,112,170,High Risk
+Multivitamin 5mg #1016,Vitamins,112,167,High Risk
+Atorvastatin 10mg #668,Heart Health,113,154,High Risk
+OptiClean Drops #1234,Eye Care,113,198,High Risk
+Burn Relief Syrup #1131,Skin Care,113,128,High Risk
+Skin Repair Cream 500mg #1150,Skin Care,113,145,High Risk
+Burn Relief 850mg #1669,Skin Care,113,197,High Risk
+Vitamin D3 850mg #1829,Vitamins,114,212,High Risk
+Folic Acid 1000mg #1108,Women Health,114,124,High Risk
+Salbutamol 5mg #1119,Respiratory Care,114,170,High Risk
+Antiseptic Solution 5mg #1264,Skin Care,114,200,High Risk
+Cefixime 850mg #624,Antibiotics,114,136,High Risk
+Probiotic Syrup #693,Digestive Health,114,142,High Risk
+Respira Plus Capsules #1024,Respiratory Care,114,147,High Risk
+Paracetamol 850mg #299,Pain Relief,115,127,High Risk
+Baby Fever Relief Spray #1339,Baby Care,115,153,High Risk
+Losartan Drops #1513,Heart Health,116,149,High Risk
+Kids Vitamins Spray #1836,Baby Care,116,127,High Risk
+Zinc Plus Capsules #1977,Vitamins,116,135,High Risk
+VisionCare 20mg #273,Eye Care,116,179,High Risk
+Doxycycline Drops #1042,Antibiotics,116,165,High Risk
+Skin Repair Cream Inhaler #731,Skin Care,116,144,High Risk
+HydraDerm Drops #587,Skin Care,116,169,High Risk
+Insulin Pen Capsules #893,Diabetes Care,117,180,High Risk
+Women Multi 500mg #165,Women Health,117,214,High Risk
+Iron Supplement Spray #72,Women Health,117,143,High Risk
+Paracetamol 10mg #335,Pain Relief,117,128,High Risk
+Baby Cream Tablets #499,Baby Care,117,171,High Risk
+Ibuprofen Drops #1690,Pain Relief,117,156,High Risk
+Vitamin D3 5mg #1400,Vitamins,118,149,High Risk
+Diabetic Care Kit Drops #1347,Diabetes Care,118,143,High Risk
+Burn Relief Drops #272,Skin Care,118,162,High Risk
+Gliclazide Cream #67,Diabetes Care,119,201,High Risk
+Probiotic Cream #1398,Digestive Health,119,129,High Risk
+Losartan Spray #1563,Heart Health,120,145,High Risk
+OptiClean Spray #1323,Eye Care,120,127,High Risk
+BronchoClear 250mg #1732,Respiratory Care,120,168,High Risk
+Respira Plus Inhaler #1645,Respiratory Care,120,150,High Risk
+Burn Relief 850mg #787,Skin Care,120,185,High Risk
+Glucose Strips 850mg #709,Diabetes Care,120,162,High Risk
+ColdMax Syrup 500mg #739,Cold and Flu,121,180,High Risk
+Diclofenac 10mg #609,Pain Relief,121,136,High Risk
+Allergy Relief 850mg #770,Respiratory Care,122,209,High Risk
+Insulin Pen Syrup #845,Diabetes Care,123,143,High Risk
+Folic Acid Cream #264,Women Health,123,129,High Risk
+BronchoClear 10mg #462,Respiratory Care,123,175,High Risk
+Kids Vitamins Syrup #1431,Baby Care,123,211,High Risk
+Vitamin D3 Inhaler #1540,Vitamins,124,147,High Risk
+Burn Relief Drops #64,Skin Care,124,155,High Risk
+Cardio Protect 500mg #691,Heart Health,124,125,High Risk
+Baby Syrup Syrup #576,Baby Care,125,129,High Risk
+Diabetic Care Kit 20mg #201,Diabetes Care,125,128,High Risk
+Iron Supplement Syrup #340,Women Health,125,162,High Risk
+Dry Eye Gel 5mg #1721,Eye Care,125,148,High Risk
+Diclofenac 1000mg #1699,Pain Relief,125,168,High Risk
+Azithromycin 10mg #1728,Antibiotics,126,193,High Risk
+Vitamin D3 5mg #1599,Vitamins,126,143,High Risk
+Naproxen Syrup #1221,Pain Relief,126,206,High Risk
+Paracetamol Tablets #626,Pain Relief,126,188,High Risk
+Losartan Capsules #694,Heart Health,126,171,High Risk
+FluRelief Drops #825,Cold and Flu,126,165,High Risk
+CoughStop 850mg #852,Cold and Flu,127,195,High Risk
+Antiseptic Solution Capsules #934,Skin Care,127,175,High Risk
+Hormone Balance 500mg #1213,Women Health,127,175,High Risk
+Paracetamol 500mg #1832,Pain Relief,128,191,High Risk
+Metformin 250mg #865,Diabetes Care,128,167,High Risk
+Omega 3 Spray #810,Vitamins,128,166,High Risk
+Burn Relief 20mg #5,Skin Care,128,170,High Risk
+Bisoprolol Inhaler #1654,Heart Health,129,147,High Risk
+VisionCare Inhaler #407,Eye Care,130,179,High Risk
+Diclofenac Syrup #333,Pain Relief,131,212,High Risk
+Throat Relief Syrup #836,Cold and Flu,131,160,High Risk
+Cardio Protect 250mg #963,Heart Health,131,187,High Risk
+ColdMax Syrup Drops #756,Cold and Flu,131,194,High Risk
+Burn Relief 500mg #1714,Skin Care,131,178,High Risk
+Amoxicillin 500mg #1558,Antibiotics,131,214,High Risk
+Vitamin C Gel #550,Vitamins,132,169,High Risk
+OptiClean 500mg #700,Eye Care,133,203,High Risk
+Anti-Redness Drops Tablets #965,Eye Care,133,190,High Risk
+Cardio Protect 500mg #1066,Heart Health,133,155,High Risk
+Naproxen 250mg #26,Pain Relief,133,217,High Risk
+Zinc Plus 1000mg #1110,Vitamins,133,145,High Risk
+Omeprazole Capsules #1904,Digestive Health,133,134,High Risk
+Cefixime Inhaler #1494,Antibiotics,134,217,High Risk
+BronchoClear Inhaler #186,Respiratory Care,134,158,High Risk
+Bisoprolol 10mg #1379,Heart Health,135,167,High Risk
+Asthma Inhaler Inhaler #1806,Respiratory Care,135,139,High Risk
+Ciprofloxacin Syrup #312,Antibiotics,136,137,High Risk
+AcneCare Gel Drops #280,Skin Care,136,195,High Risk
+Anti-Redness Drops 850mg #580,Eye Care,136,168,High Risk
+Naproxen Syrup #1756,Pain Relief,137,164,High Risk
+Probiotic Spray #1705,Digestive Health,137,199,High Risk
+Digestive Enzymes 500mg #1184,Digestive Health,138,192,High Risk
+Respira Plus 10mg #558,Respiratory Care,138,193,High Risk
+Aspirin Gel #800,Pain Relief,138,154,High Risk
+Nasal Spray 500mg #9,Cold and Flu,138,163,High Risk
+Ciprofloxacin 500mg #130,Antibiotics,139,185,High Risk
+Respira Plus Inhaler #176,Respiratory Care,139,152,High Risk
+Probiotic Drops #1536,Digestive Health,139,159,High Risk
+Dry Eye Gel Syrup #1461,Eye Care,141,145,High Risk
+ColdMax Syrup Syrup #132,Cold and Flu,141,190,High Risk
+Anti-Redness Drops 250mg #343,Eye Care,142,187,High Risk
+Allergy Relief 500mg #422,Respiratory Care,142,170,High Risk
+Burn Relief Tablets #363,Skin Care,143,167,High Risk
+Hormone Balance 250mg #108,Women Health,143,162,High Risk
+CoughStop Capsules #1399,Cold and Flu,143,209,High Risk
+Eye Drops 250mg #1302,Eye Care,144,154,High Risk
+AcneCare Gel Syrup #58,Skin Care,144,163,High Risk
+Allergy Relief 20mg #1511,Respiratory Care,145,150,High Risk
+AcneCare Gel 500mg #337,Skin Care,146,192,High Risk
+Metformin 250mg #1074,Diabetes Care,146,147,High Risk
+Vitamin D3 250mg #994,Vitamins,146,191,High Risk
+Dry Eye Gel 5mg #632,Eye Care,147,179,High Risk
+Paracetamol Inhaler #102,Pain Relief,147,157,High Risk
+Cefixime 20mg #1310,Antibiotics,147,169,High Risk
+Glucose Strips 10mg #1737,Diabetes Care,147,194,High Risk
+Losartan Tablets #1622,Heart Health,147,189,High Risk
+HydraDerm Capsules #1864,Skin Care,147,171,High Risk
+VisionCare Drops #1200,Eye Care,148,156,High Risk
+Nasal Spray 500mg #125,Cold and Flu,148,198,High Risk
+Throat Relief Cream #529,Cold and Flu,148,218,High Risk
+Vitamin C 1000mg #708,Vitamins,148,155,High Risk
+Paracetamol Tablets #1048,Pain Relief,149,151,High Risk
+Vitamin D3 Syrup #892,Vitamins,150,204,High Risk
+Hormone Balance 20mg #778,Women Health,150,175,High Risk
+Baby Syrup Capsules #1993,Baby Care,150,218,High Risk
+Naproxen 500mg #1396,Pain Relief,151,182,High Risk
+Ibuprofen 10mg #958,Pain Relief,151,163,High Risk
+Dry Eye Gel Tablets #1405,Eye Care,152,200,High Risk
+Anti-Redness Drops Inhaler #1802,Eye Care,153,220,High Risk
+Ciprofloxacin 1000mg #1586,Antibiotics,155,195,High Risk
+Folic Acid 10mg #355,Women Health,155,170,High Risk
+BronchoClear Syrup #110,Respiratory Care,155,195,High Risk
+OptiClean Drops #1790,Eye Care,156,156,High Risk
+Omega 3 1000mg #1930,Vitamins,156,174,High Risk
+Zinc Plus 10mg #674,Vitamins,157,166,High Risk
+Amoxicillin Syrup #690,Antibiotics,159,186,High Risk
+Losartan Gel #1752,Heart Health,159,205,High Risk
+FluRelief 500mg #1360,Cold and Flu,159,173,High Risk
+Calcium Plus Spray #1205,Women Health,160,180,High Risk
+Losartan 1000mg #1252,Heart Health,160,208,High Risk
+Cefixime Capsules #1075,Antibiotics,161,164,High Risk
+Diabetic Care Kit Spray #233,Diabetes Care,161,177,High Risk
+Infant Drops 500mg #540,Baby Care,162,162,High Risk
+BronchoClear Spray #444,Respiratory Care,162,176,High Risk
+Kids Vitamins Cream #172,Baby Care,163,170,High Risk
+Ciprofloxacin 250mg #1008,Antibiotics,163,217,High Risk
+Diabetic Care Kit Capsules #802,Diabetes Care,163,176,High Risk
+Baby Cream Gel #1674,Baby Care,164,173,High Risk
+Cefixime 850mg #1766,Antibiotics,165,167,High Risk
+Respira Plus 1000mg #1355,Respiratory Care,165,173,High Risk
+Hormone Balance Gel #1344,Women Health,165,195,High Risk
+ColdMax Syrup 5mg #1148,Cold and Flu,166,212,High Risk
+Throat Relief Tablets #910,Cold and Flu,166,206,High Risk
+Diclofenac Gel #47,Pain Relief,166,173,High Risk
+Allergy Relief Tablets #482,Respiratory Care,166,195,High Risk
+FluRelief 10mg #669,Cold and Flu,167,216,High Risk
+Multivitamin Drops #874,Vitamins,170,204,High Risk
+Eye Drops Drops #905,Eye Care,172,182,High Risk
+Amoxicillin 1000mg #1490,Antibiotics,172,215,High Risk
+AcneCare Gel 850mg #751,Skin Care,173,195,High Risk
+Baby Fever Relief 250mg #1427,Baby Care,174,176,High Risk
+Cefixime Inhaler #1340,Antibiotics,175,207,High Risk
+Women Multi 1000mg #704,Women Health,176,197,High Risk
+Zinc Plus 250mg #37,Vitamins,176,210,High Risk
+Stomach Relief 5mg #215,Digestive Health,177,203,High Risk
+CoughStop Gel #402,Cold and Flu,177,195,High Risk
+Azithromycin Gel #243,Antibiotics,178,214,High Risk
+Kids Vitamins 500mg #619,Baby Care,178,211,High Risk
+Amlodipine 10mg #1175,Heart Health,76,54,Medium Risk
+Metformin Inhaler #371,Diabetes Care,79,50,Medium Risk
+Doxycycline 20mg #776,Antibiotics,81,53,Medium Risk
+Gliclazide 5mg #897,Diabetes Care,81,80,Medium Risk
+Infant Drops Inhaler #1794,Baby Care,83,77,Medium Risk
+Asthma Inhaler Tablets #1126,Respiratory Care,88,80,Medium Risk
+Zinc Plus 500mg #1570,Vitamins,91,67,Medium Risk
+Ciprofloxacin Capsules #317,Antibiotics,92,85,Medium Risk
+Baby Fever Relief 5mg #157,Baby Care,92,86,Medium Risk
+OptiClean Syrup #921,Eye Care,94,92,Medium Risk
+Amoxicillin 850mg #950,Antibiotics,96,93,Medium Risk
+Respira Plus Inhaler #1415,Respiratory Care,96,80,Medium Risk
+Salbutamol Spray #1630,Respiratory Care,97,79,Medium Risk
+VisionCare 850mg #440,Eye Care,98,71,Medium Risk
+Cardio Protect Spray #472,Heart Health,100,77,Medium Risk
+Vitamin D3 Tablets #1774,Vitamins,100,65,Medium Risk
+Hormone Balance Gel #1137,Women Health,101,83,Medium Risk
+Doxycycline 5mg #370,Antibiotics,103,100,Medium Risk
+Antiseptic Solution 1000mg #155,Skin Care,104,97,Medium Risk
+Insulin Pen 500mg #1916,Diabetes Care,104,95,Medium Risk
+Atorvastatin Drops #1596,Heart Health,105,62,Medium Risk
+Burn Relief 1000mg #78,Skin Care,106,57,Medium Risk
+OptiClean Cream #548,Eye Care,106,100,Medium Risk
+Insulin Pen 500mg #1941,Diabetes Care,108,103,Medium Risk
+OptiClean Inhaler #1979,Eye Care,108,104,Medium Risk
+Eye Drops Inhaler #1915,Eye Care,112,108,Medium Risk
+Iron Supplement Spray #1393,Women Health,112,98,Medium Risk
+Insulin Pen Cream #500,Diabetes Care,112,88,Medium Risk
+Naproxen 20mg #672,Pain Relief,113,93,Medium Risk
+Atorvastatin 500mg #1017,Heart Health,114,105,Medium Risk
+Diabetic Care Kit Inhaler #105,Diabetes Care,114,112,Medium Risk
+Baby Cream 850mg #372,Baby Care,115,88,Medium Risk
+BronchoClear Spray #136,Respiratory Care,116,89,Medium Risk
+VisionCare Syrup #386,Eye Care,117,105,Medium Risk
+Cefixime Tablets #1057,Antibiotics,117,97,Medium Risk
+Omeprazole Inhaler #1694,Digestive Health,117,105,Medium Risk
+Baby Cream Spray #1357,Baby Care,119,114,Medium Risk
+Cefixime 5mg #314,Antibiotics,119,83,Medium Risk
+Dry Eye Gel Spray #115,Eye Care,119,94,Medium Risk
+Baby Syrup Tablets #451,Baby Care,121,77,Medium Risk
+AcneCare Gel Inhaler #685,Skin Care,121,81,Medium Risk
+Paracetamol Capsules #1582,Pain Relief,121,94,Medium Risk
+Naproxen 20mg #1823,Pain Relief,121,86,Medium Risk
+Allergy Relief Syrup #1451,Respiratory Care,122,116,Medium Risk
+Probiotic Spray #782,Digestive Health,122,116,Medium Risk
+Cardio Protect Drops #779,Heart Health,123,91,Medium Risk
+Women Multi Capsules #1105,Women Health,123,72,Medium Risk
+Vitamin C 500mg #1565,Vitamins,125,107,Medium Risk
+Stomach Relief Cream #1912,Digestive Health,125,91,Medium Risk
+Respira Plus Capsules #160,Respiratory Care,125,105,Medium Risk
+Women Multi 20mg #361,Women Health,126,99,Medium Risk
+Naproxen 10mg #758,Pain Relief,126,114,Medium Risk
+OptiClean Drops #607,Eye Care,126,73,Medium Risk
+ColdMax Syrup 500mg #522,Cold and Flu,127,121,Medium Risk
+Metformin Inhaler #1809,Diabetes Care,127,119,Medium Risk
+Digestive Enzymes Tablets #807,Digestive Health,128,91,Medium Risk
+Zinc Plus 250mg #454,Vitamins,129,84,Medium Risk
+Cefixime Gel #1828,Antibiotics,129,74,Medium Risk
+Dry Eye Gel Inhaler #1571,Eye Care,129,70,Medium Risk
+Calcium Plus Cream #1509,Women Health,130,87,Medium Risk
+HydraDerm Cream #1658,Skin Care,130,88,Medium Risk
+Vitamin C Inhaler #1948,Vitamins,130,111,Medium Risk
+OptiClean 850mg #1931,Eye Care,130,103,Medium Risk
+Folic Acid 500mg #1957,Women Health,131,104,Medium Risk
+Asthma Inhaler 850mg #1983,Respiratory Care,131,125,Medium Risk
+Diabetic Care Kit Capsules #1587,Diabetes Care,131,85,Medium Risk
+Omega 3 Cream #494,Vitamins,131,126,Medium Risk
+Omeprazole 5mg #344,Digestive Health,131,107,Medium Risk
+Digestive Enzymes 850mg #947,Digestive Health,131,94,Medium Risk
+Gliclazide Capsules #742,Diabetes Care,131,88,Medium Risk
+Anti-Acid 850mg #722,Digestive Health,131,90,Medium Risk
+Allergy Relief Capsules #689,Respiratory Care,132,129,Medium Risk
+Stomach Relief Syrup #736,Digestive Health,133,94,Medium Risk
+Omeprazole Capsules #231,Digestive Health,134,127,Medium Risk
+Allergy Relief 20mg #1117,Respiratory Care,134,128,Medium Risk
+Zinc Plus Drops #1700,Vitamins,134,83,Medium Risk
+Stomach Relief 1000mg #1847,Digestive Health,135,71,Medium Risk
+ColdMax Syrup Drops #1910,Cold and Flu,135,132,Medium Risk
+VisionCare 5mg #1121,Eye Care,135,85,Medium Risk
+Ciprofloxacin Spray #16,Antibiotics,135,110,Medium Risk
+Losartan 500mg #746,Heart Health,135,88,Medium Risk
+Probiotic Cream #964,Digestive Health,135,103,Medium Risk
+Omega 3 Spray #1101,Vitamins,136,108,Medium Risk
+ColdMax Syrup Tablets #1482,Cold and Flu,136,118,Medium Risk
+Omeprazole Spray #1897,Digestive Health,136,109,Medium Risk
+Ciprofloxacin Syrup #1980,Antibiotics,137,106,Medium Risk
+VisionCare Spray #1873,Eye Care,138,90,Medium Risk
+FluRelief 250mg #956,Cold and Flu,138,116,Medium Risk
+Antiseptic Solution Inhaler #1078,Skin Care,139,122,Medium Risk
+Metformin 5mg #676,Diabetes Care,139,79,Medium Risk
+Antiseptic Solution Syrup #311,Skin Care,139,124,Medium Risk
+Omega 3 20mg #1426,Vitamins,141,134,Medium Risk
+CoughStop 10mg #95,Cold and Flu,143,104,Medium Risk
+Baby Cream 500mg #263,Baby Care,143,84,Medium Risk
+VisionCare 500mg #953,Eye Care,144,104,Medium Risk
+Glucose Strips 10mg #1471,Diabetes Care,144,120,Medium Risk
+CoughStop 10mg #1449,Cold and Flu,145,103,Medium Risk
+Hormone Balance Tablets #1269,Women Health,145,127,Medium Risk
+Calcium Plus Spray #1905,Women Health,145,82,Medium Risk
+Cefixime 10mg #555,Antibiotics,145,108,Medium Risk
+VisionCare 10mg #189,Eye Care,145,135,Medium Risk
+Folic Acid 10mg #83,Women Health,145,104,Medium Risk
+Asthma Inhaler 500mg #46,Respiratory Care,145,105,Medium Risk
+Baby Fever Relief Cream #347,Baby Care,145,122,Medium Risk
+Vitamin C 500mg #479,Vitamins,146,79,Medium Risk
+Zinc Plus Syrup #428,Vitamins,146,113,Medium Risk
+Bisoprolol Inhaler #652,Heart Health,146,141,Medium Risk
+Doxycycline Cream #841,Antibiotics,146,92,Medium Risk
+Amoxicillin 250mg #1778,Antibiotics,146,129,Medium Risk
+OptiClean Gel #1002,Eye Care,147,109,Medium Risk
+HydraDerm Capsules #520,Skin Care,148,125,Medium Risk
+Baby Cream 10mg #69,Baby Care,148,95,Medium Risk
+Infant Drops Spray #1839,Baby Care,148,107,Medium Risk
+Vitamin C Capsules #1532,Vitamins,148,118,Medium Risk
+FluRelief 1000mg #1305,Cold and Flu,149,107,Medium Risk
+Ibuprofen Drops #1893,Pain Relief,149,120,Medium Risk
+Ciprofloxacin Drops #449,Antibiotics,149,146,Medium Risk
+Burn Relief 500mg #857,Skin Care,150,85,Medium Risk
+Eye Drops Capsules #762,Eye Care,150,106,Medium Risk
+Hormone Balance 20mg #707,Women Health,150,131,Medium Risk
+Kids Vitamins 850mg #1940,Baby Care,150,108,Medium Risk
+Anti-Redness Drops Cream #1818,Eye Care,150,139,Medium Risk
+OptiClean Capsules #1709,Eye Care,150,135,Medium Risk
+Doxycycline Syrup #1726,Antibiotics,150,114,Medium Risk
+Dry Eye Gel 850mg #1285,Eye Care,150,128,Medium Risk
+Vitamin D3 250mg #1395,Vitamins,150,115,Medium Risk
+Nasal Spray Gel #1318,Cold and Flu,151,125,Medium Risk
+Kids Vitamins Cream #1919,Baby Care,151,141,Medium Risk
+Naproxen 10mg #786,Pain Relief,151,139,Medium Risk
+Respira Plus Tablets #645,Respiratory Care,152,149,Medium Risk
+FluRelief Gel #457,Cold and Flu,152,100,Medium Risk
+ColdMax Syrup 500mg #15,Cold and Flu,152,87,Medium Risk
+AcneCare Gel Spray #178,Skin Care,152,91,Medium Risk
+Metformin 850mg #1322,Diabetes Care,152,100,Medium Risk
+Atorvastatin Capsules #1409,Heart Health,153,103,Medium Risk
+Salbutamol Spray #334,Respiratory Care,153,107,Medium Risk
+Digestive Enzymes Syrup #359,Digestive Health,154,113,Medium Risk
+Omega 3 Spray #98,Vitamins,154,118,Medium Risk
+Stomach Relief Syrup #1144,Digestive Health,154,122,Medium Risk
+Anti-Acid Inhaler #1191,Digestive Health,154,117,Medium Risk
+Respira Plus Gel #1680,Respiratory Care,154,146,Medium Risk
+Azithromycin Syrup #1122,Antibiotics,155,117,Medium Risk
+VisionCare 250mg #1880,Eye Care,156,140,Medium Risk
+Zinc Plus 250mg #265,Vitamins,156,154,Medium Risk
+Doxycycline Drops #430,Antibiotics,156,127,Medium Risk
+VisionCare Spray #834,Eye Care,156,86,Medium Risk
+Baby Fever Relief Syrup #1193,Baby Care,157,120,Medium Risk
+VisionCare Cream #1410,Eye Care,157,94,Medium Risk
+FluRelief Capsules #1169,Cold and Flu,158,152,Medium Risk
+Hormone Balance 250mg #1852,Women Health,158,116,Medium Risk
+Diclofenac Capsules #1686,Pain Relief,158,150,Medium Risk
+Atorvastatin 250mg #815,Heart Health,158,111,Medium Risk
+Anti-Acid Tablets #724,Digestive Health,158,133,Medium Risk
+Probiotic Inhaler #608,Digestive Health,161,100,Medium Risk
+Nasal Spray 850mg #468,Cold and Flu,161,143,Medium Risk
+Hormone Balance Syrup #1397,Women Health,161,132,Medium Risk
+Omeprazole Gel #1988,Digestive Health,162,123,Medium Risk
+Hormone Balance Capsules #475,Women Health,162,136,Medium Risk
+Aspirin 5mg #795,Pain Relief,162,128,Medium Risk
+Gliclazide Inhaler #799,Diabetes Care,163,137,Medium Risk
+Antiseptic Solution 20mg #595,Skin Care,163,87,Medium Risk
+Metformin Tablets #620,Diabetes Care,163,105,Medium Risk
+Anti-Redness Drops 500mg #28,Eye Care,163,106,Medium Risk
+BronchoClear 250mg #1643,Respiratory Care,163,145,Medium Risk
+CoughStop Drops #1992,Cold and Flu,164,117,Medium Risk
+Diclofenac 850mg #1392,Pain Relief,164,130,Medium Risk
+Baby Cream Inhaler #1295,Baby Care,164,91,Medium Risk
+Dry Eye Gel 5mg #503,Eye Care,164,83,Medium Risk
+Omeprazole Drops #435,Digestive Health,164,154,Medium Risk
+Zinc Plus Inhaler #590,Vitamins,164,123,Medium Risk
+Anti-Acid Inhaler #733,Digestive Health,165,146,Medium Risk
+Baby Cream Drops #381,Baby Care,165,139,Medium Risk
+Multivitamin 500mg #4,Vitamins,165,85,Medium Risk
+Anti-Acid Cream #1281,Digestive Health,165,148,Medium Risk
+Amoxicillin Syrup #1314,Antibiotics,165,159,Medium Risk
+Amlodipine Spray #1470,Heart Health,165,85,Medium Risk
+Ibuprofen 10mg #1498,Pain Relief,166,110,Medium Risk
+Baby Fever Relief Spray #1750,Baby Care,166,133,Medium Risk
+Allergy Relief Spray #162,Respiratory Care,166,123,Medium Risk
+Bisoprolol 20mg #717,Heart Health,166,140,Medium Risk
+Digestive Enzymes Capsules #646,Digestive Health,166,144,Medium Risk
+Vitamin C Syrup #972,Vitamins,166,122,Medium Risk
+Anti-Redness Drops 5mg #1025,Eye Care,167,136,Medium Risk
+Diabetic Care Kit 5mg #833,Diabetes Care,167,131,Medium Risk
+Vitamin D3 Capsules #1058,Vitamins,168,157,Medium Risk
+BronchoClear Gel #603,Respiratory Care,168,114,Medium Risk
+Nasal Spray 850mg #328,Cold and Flu,168,162,Medium Risk
+Probiotic 850mg #1805,Digestive Health,168,136,Medium Risk
+Stomach Relief Cream #1506,Digestive Health,168,116,Medium Risk
+Kids Vitamins 850mg #1337,Baby Care,169,85,Medium Risk
+Salbutamol 10mg #931,Respiratory Care,169,98,Medium Risk
+Vitamin C 1000mg #358,Vitamins,170,134,Medium Risk
+Amlodipine Tablets #1267,Heart Health,170,156,Medium Risk
+Anti-Acid Drops #1098,Digestive Health,170,130,Medium Risk
+Multivitamin Gel #1140,Vitamins,171,147,Medium Risk
+Atorvastatin 500mg #346,Heart Health,171,146,Medium Risk
+Paracetamol Tablets #538,Pain Relief,171,147,Medium Risk
+BronchoClear Drops #203,Respiratory Care,171,125,Medium Risk
+Allergy Relief Spray #765,Respiratory Care,171,89,Medium Risk
+CoughStop Spray #844,Cold and Flu,172,165,Medium Risk
+Anti-Redness Drops Spray #1062,Eye Care,172,119,Medium Risk
+ColdMax Syrup Gel #171,Cold and Flu,172,111,Medium Risk
+Eye Drops Spray #391,Eye Care,172,102,Medium Risk
+Baby Syrup 20mg #1177,Baby Care,172,151,Medium Risk
+Omeprazole 1000mg #1231,Digestive Health,172,123,Medium Risk
+Doxycycline 20mg #1567,Antibiotics,172,104,Medium Risk
+Vitamin C 5mg #1460,Vitamins,172,122,Medium Risk
+Anti-Acid 250mg #1416,Digestive Health,173,110,Medium Risk
+Women Multi Syrup #1569,Women Health,173,140,Medium Risk
+Azithromycin 500mg #1495,Antibiotics,173,169,Medium Risk
+Burn Relief Capsules #1973,Skin Care,173,146,Medium Risk
+Paracetamol Syrup #504,Pain Relief,173,162,Medium Risk
+Omeprazole Gel #236,Digestive Health,173,162,Medium Risk
+Diclofenac Drops #955,Pain Relief,173,124,Medium Risk
+Zinc Plus Syrup #755,Vitamins,173,87,Medium Risk
+Vitamin C Drops #589,Vitamins,173,155,Medium Risk
+Azithromycin 20mg #649,Antibiotics,174,116,Medium Risk
+Omeprazole 10mg #1000,Digestive Health,174,130,Medium Risk
+Amoxicillin Inhaler #1065,Antibiotics,174,167,Medium Risk
+Antiseptic Solution Capsules #913,Skin Care,174,169,Medium Risk
+Hormone Balance 850mg #902,Women Health,174,169,Medium Risk
+Vitamin C Inhaler #32,Vitamins,174,157,Medium Risk
+Asthma Inhaler Spray #1681,Respiratory Care,174,115,Medium Risk
+Omega 3 Inhaler #1469,Vitamins,174,172,Medium Risk
+Azithromycin 10mg #1228,Antibiotics,174,166,Medium Risk
+Folic Acid 10mg #1194,Women Health,175,134,Medium Risk
+Burn Relief Capsules #487,Skin Care,175,163,Medium Risk
+Allergy Relief 5mg #282,Respiratory Care,175,123,Medium Risk
+Digestive Enzymes 850mg #785,Digestive Health,175,107,Medium Risk
+Aspirin Syrup #695,Pain Relief,175,121,Medium Risk
+Zinc Plus 850mg #663,Vitamins,176,88,Medium Risk
+FluRelief 20mg #571,Cold and Flu,176,115,Medium Risk
+Zinc Plus Spray #208,Vitamins,176,112,Medium Risk
+Doxycycline Drops #1227,Antibiotics,176,148,Medium Risk
+Insulin Pen Tablets #1320,Diabetes Care,176,175,Medium Risk
+Throat Relief 1000mg #1419,Cold and Flu,176,110,Medium Risk
+Aspirin Gel #1673,Pain Relief,176,153,Medium Risk
+Zinc Plus Inhaler #1691,Vitamins,176,116,Medium Risk
+Atorvastatin Drops #1838,Heart Health,176,163,Medium Risk
+Iron Supplement Tablets #1637,Women Health,177,114,Medium Risk
+Anti-Acid 850mg #1473,Digestive Health,177,169,Medium Risk
+Glucose Strips Cream #198,Diabetes Care,177,170,Medium Risk
+Baby Cream Syrup #199,Baby Care,177,95,Medium Risk
+CoughStop 500mg #683,Cold and Flu,177,151,Medium Risk
+Throat Relief 500mg #725,Cold and Flu,177,163,Medium Risk
+Calcium Plus 250mg #805,Women Health,177,115,Medium Risk
+Asthma Inhaler Inhaler #1029,Respiratory Care,177,130,Medium Risk
+Zinc Plus 250mg #602,Vitamins,178,140,Medium Risk
+HydraDerm 20mg #1991,Skin Care,178,147,Medium Risk
+Ibuprofen Gel #1383,Pain Relief,179,173,Medium Risk
+Anti-Redness Drops Inhaler #1371,Eye Care,179,93,Medium Risk
+Omega 3 20mg #1268,Vitamins,179,119,Medium Risk
+Zinc Plus Spray #318,Vitamins,179,154,Medium Risk
+HydraDerm Capsules #459,Skin Care,179,158,Medium Risk
+Salbutamol 1000mg #1040,Respiratory Care,180,96,Medium Risk
+Iron Supplement 20mg #973,Women Health,180,177,Medium Risk
+Ibuprofen Capsules #1663,Pain Relief,180,127,Medium Risk
+Omeprazole Inhaler #1881,Digestive Health,180,109,Medium Risk
+Allergy Relief 20mg #1239,Respiratory Care,182,161,Medium Risk
+Doxycycline Tablets #1516,Antibiotics,182,129,Medium Risk
+Salbutamol Capsules #1595,Respiratory Care,182,92,Medium Risk
+Metformin 5mg #954,Diabetes Care,183,93,Medium Risk
+BronchoClear Gel #584,Respiratory Care,183,152,Medium Risk
+Throat Relief 1000mg #842,Cold and Flu,184,175,Medium Risk
+CoughStop 5mg #1085,Cold and Flu,184,156,Medium Risk
+Anti-Acid 500mg #1250,Digestive Health,185,117,Medium Risk
+Multivitamin 20mg #1504,Vitamins,185,148,Medium Risk
+OptiClean 850mg #957,Eye Care,185,94,Medium Risk
+Baby Syrup Gel #614,Baby Care,185,131,Medium Risk
+Gliclazide 20mg #665,Diabetes Care,185,143,Medium Risk
+Doxycycline 20mg #784,Antibiotics,186,127,Medium Risk
+Atorvastatin Inhaler #426,Heart Health,186,168,Medium Risk
+Nasal Spray Syrup #1430,Cold and Flu,186,125,Medium Risk
+Antiseptic Solution 10mg #1220,Skin Care,186,100,Medium Risk
+Nasal Spray 250mg #1945,Cold and Flu,186,145,Medium Risk
+Skin Repair Cream 1000mg #1697,Skin Care,187,113,Medium Risk
+Naproxen 500mg #1456,Pain Relief,187,124,Medium Risk
+OptiClean Cream #1402,Eye Care,187,107,Medium Risk
+Vitamin D3 Spray #1529,Vitamins,187,102,Medium Risk
+Glucose Strips Capsules #230,Diabetes Care,187,113,Medium Risk
+Bisoprolol 10mg #145,Heart Health,188,163,Medium Risk
+AcneCare Gel Tablets #1617,Skin Care,188,102,Medium Risk
+Ibuprofen 5mg #1985,Pain Relief,188,149,Medium Risk
+Aspirin Inhaler #350,Pain Relief,189,115,Medium Risk
+Antiseptic Solution Syrup #400,Skin Care,190,171,Medium Risk
+Allergy Relief 10mg #42,Respiratory Care,190,164,Medium Risk
+HydraDerm 1000mg #185,Skin Care,190,104,Medium Risk
+Vitamin D3 Gel #877,Vitamins,190,114,Medium Risk
+OptiClean Drops #139,Eye Care,191,99,Medium Risk
+Diabetic Care Kit 500mg #293,Diabetes Care,192,96,Medium Risk
+Naproxen Gel #741,Pain Relief,192,101,Medium Risk
+Vitamin D3 250mg #1947,Vitamins,192,97,Medium Risk
+Gliclazide Inhaler #1044,Diabetes Care,193,159,Medium Risk
+Insulin Pen Cream #223,Diabetes Care,194,110,Medium Risk
+Azithromycin 250mg #866,Antibiotics,195,151,Medium Risk
+Gliclazide 5mg #867,Diabetes Care,195,102,Medium Risk
+Naproxen 850mg #791,Pain Relief,195,124,Medium Risk
+Antiseptic Solution Gel #1450,Skin Care,195,152,Medium Risk
+Respira Plus Spray #1261,Respiratory Care,195,109,Medium Risk
+Zinc Plus Cream #1500,Vitamins,196,130,Medium Risk
+Digestive Enzymes Tablets #1605,Digestive Health,196,132,Medium Risk
+Dry Eye Gel 5mg #577,Eye Care,196,138,Medium Risk
+Digestive Enzymes Cream #481,Digestive Health,196,140,Medium Risk
+Stomach Relief 10mg #104,Digestive Health,197,175,Medium Risk
+Hormone Balance Capsules #1564,Women Health,197,106,Medium Risk
+Cefixime 500mg #1975,Antibiotics,198,134,Medium Risk
+Digestive Enzymes 250mg #209,Digestive Health,198,118,Medium Risk
+Vitamin C Drops #630,Vitamins,201,158,Medium Risk
+AcneCare Gel 250mg #1030,Skin Care,201,101,Medium Risk
+VisionCare 5mg #192,Eye Care,202,144,Medium Risk
+Omeprazole 20mg #57,Digestive Health,202,177,Medium Risk
+Allergy Relief 20mg #1998,Respiratory Care,202,140,Medium Risk
+Salbutamol Tablets #1324,Respiratory Care,202,103,Medium Risk
+Diabetic Care Kit 10mg #1588,Diabetes Care,203,133,Medium Risk
+Doxycycline Cream #1701,Antibiotics,203,116,Medium Risk
+Bisoprolol Syrup #1733,Heart Health,203,173,Medium Risk
+Respira Plus Capsules #1286,Respiratory Care,204,110,Medium Risk
+Dry Eye Gel Spray #429,Eye Care,204,130,Medium Risk
+Burn Relief Syrup #1349,Skin Care,205,112,Medium Risk
+Vitamin C 850mg #1627,Vitamins,206,116,Medium Risk
+Burn Relief Cream #1808,Skin Care,206,118,Medium Risk
+Diabetic Care Kit Gel #1901,Diabetes Care,207,177,Medium Risk
+BronchoClear Inhaler #1248,Respiratory Care,207,136,Medium Risk
+Baby Syrup 850mg #961,Baby Care,207,126,Medium Risk
+Amoxicillin 10mg #578,Antibiotics,208,157,Medium Risk
+Respira Plus Spray #153,Respiratory Care,209,107,Medium Risk
+Throat Relief 5mg #197,Cold and Flu,211,166,Medium Risk
+Doxycycline 850mg #238,Antibiotics,211,114,Medium Risk
+Baby Syrup 500mg #394,Baby Care,211,161,Medium Risk
+Eye Drops Cream #764,Eye Care,211,178,Medium Risk
+HydraDerm 20mg #164,Skin Care,212,179,Medium Risk
+Baby Syrup 250mg #1559,Baby Care,217,166,Medium Risk
+Allergy Relief Spray #1530,Respiratory Care,217,120,Medium Risk
+Salbutamol Syrup #1871,Respiratory Care,217,114,Medium Risk
+Gliclazide 250mg #354,Diabetes Care,218,139,Medium Risk
+Paracetamol Inhaler #1735,Pain Relief,220,161,Medium Risk
+Burn Relief 5mg #1223,Skin Care,223,126,Medium Risk
+AcneCare Gel Tablets #699,Skin Care,223,153,Medium Risk
+Doxycycline Cream #881,Antibiotics,224,139,Medium Risk
+Digestive Enzymes 250mg #1859,Digestive Health,224,136,Medium Risk
+Glucose Strips 20mg #1670,Diabetes Care,225,120,Medium Risk
+CoughStop Gel #1946,Cold and Flu,225,130,Medium Risk
+Zinc Plus 5mg #1432,Vitamins,225,160,Medium Risk
+Antiseptic Solution Cream #107,Skin Care,225,161,Medium Risk
+Iron Supplement 850mg #1848,Women Health,227,159,Medium Risk
+CoughStop 500mg #267,Cold and Flu,228,158,Medium Risk
+Women Multi 250mg #1717,Women Health,229,128,Medium Risk
+Iron Supplement Drops #612,Women Health,230,153,Medium Risk
+VisionCare 20mg #879,Eye Care,233,128,Medium Risk
+Baby Cream 5mg #1356,Baby Care,233,119,Medium Risk
+ColdMax Syrup 5mg #1843,Cold and Flu,236,119,Medium Risk
+AcneCare Gel Capsules #1683,Skin Care,238,160,Medium Risk
+Folic Acid 250mg #1109,Women Health,238,152,Medium Risk
+Skin Repair Cream 20mg #937,Skin Care,238,178,Medium Risk
+Nasal Spray 1000mg #36,Cold and Flu,238,159,Medium Risk
+ColdMax Syrup Gel #848,Cold and Flu,239,122,Medium Risk
+Respira Plus 5mg #1676,Respiratory Care,239,122,Medium Risk
+Baby Fever Relief Cream #889,Baby Care,240,176,Medium Risk
+Burn Relief 850mg #1816,Skin Care,241,146,Medium Risk
+Omega 3 Capsules #1265,Vitamins,241,164,Medium Risk
+Diabetic Care Kit Tablets #89,Diabetes Care,242,123,Medium Risk
+Glucose Strips Tablets #351,Diabetes Care,243,157,Medium Risk
+Calcium Plus 500mg #1343,Women Health,245,130,Medium Risk
+Calcium Plus Cream #1857,Women Health,245,180,Medium Risk
+Diabetic Care Kit 850mg #1817,Diabetes Care,246,158,Medium Risk
+CoughStop Gel #1775,Cold and Flu,246,180,Medium Risk
+Kids Vitamins 1000mg #1179,Baby Care,247,145,Medium Risk
+Anti-Acid 1000mg #839,Digestive Health,248,137,Medium Risk
+Baby Syrup Syrup #557,Baby Care,248,157,Medium Risk
+Folic Acid 20mg #10,Women Health,249,154,Medium Risk
+Iron Supplement 850mg #1251,Women Health,250,133,Medium Risk
+Cardio Protect 5mg #1719,Heart Health,250,128,Medium Risk
+Asthma Inhaler 10mg #1872,Respiratory Care,252,179,Medium Risk
+Asthma Inhaler Syrup #706,Respiratory Care,252,132,Medium Risk
+Allergy Relief Syrup #498,Respiratory Care,254,173,Medium Risk
+Skin Repair Cream Spray #1096,Skin Care,254,164,Medium Risk
+Baby Cream Capsules #1896,Baby Care,255,161,Medium Risk
+Respira Plus Capsules #543,Respiratory Care,255,130,Medium Risk
+Nasal Spray 250mg #200,Cold and Flu,256,163,Medium Risk
+Nasal Spray Tablets #477,Cold and Flu,257,179,Medium Risk
+Asthma Inhaler 500mg #167,Respiratory Care,258,157,Medium Risk
+Diclofenac 850mg #1783,Pain Relief,258,134,Medium Risk
+FluRelief 1000mg #1408,Cold and Flu,258,140,Medium Risk
+Metformin Drops #655,Diabetes Care,259,149,Medium Risk
+Anti-Redness Drops 5mg #245,Eye Care,260,142,Medium Risk
+Anti-Redness Drops Tablets #1976,Eye Care,260,150,Medium Risk
+Calcium Plus Tablets #1672,Women Health,261,168,Medium Risk
+Metformin Cream #849,Diabetes Care,261,161,Medium Risk
+Atorvastatin 10mg #719,Heart Health,262,168,Medium Risk
+Vitamin C 500mg #749,Vitamins,262,176,Medium Risk
+Nasal Spray 1000mg #1346,Cold and Flu,264,169,Medium Risk
+Azithromycin 250mg #1247,Antibiotics,265,155,Medium Risk
+Kids Vitamins 10mg #1914,Baby Care,266,139,Medium Risk
+Asthma Inhaler Cream #1918,Respiratory Care,267,168,Medium Risk
+Digestive Enzymes Capsules #1300,Digestive Health,268,137,Medium Risk
+Burn Relief 20mg #1474,Skin Care,268,137,Medium Risk
+Skin Repair Cream 5mg #1011,Skin Care,268,139,Medium Risk
+Allergy Relief 850mg #409,Respiratory Care,268,170,Medium Risk
+Hormone Balance Tablets #936,Women Health,269,144,Medium Risk
+Naproxen Spray #484,Pain Relief,270,148,Medium Risk
+Paracetamol 5mg #376,Pain Relief,272,169,Medium Risk
+Losartan Tablets #68,Heart Health,272,150,Medium Risk
+Baby Syrup 500mg #960,Baby Care,272,177,Medium Risk
+Vitamin C 850mg #1073,Vitamins,272,154,Medium Risk
+AcneCare Gel Gel #1235,Skin Care,272,171,Medium Risk
+Allergy Relief Spray #1317,Respiratory Care,273,140,Medium Risk
+Aspirin Gel #1166,Pain Relief,277,147,Medium Risk
+Omega 3 Spray #1039,Vitamins,277,158,Medium Risk
+Glucose Strips 5mg #651,Diabetes Care,278,155,Medium Risk
+Omega 3 250mg #410,Vitamins,281,153,Medium Risk
+Atorvastatin Inhaler #295,Heart Health,286,178,Medium Risk
+AcneCare Gel 250mg #1083,Skin Care,287,165,Medium Risk
+Digestive Enzymes 850mg #1350,Digestive Health,289,169,Medium Risk
+Burn Relief Cream #392,Skin Care,290,151,Medium Risk
+Bisoprolol Spray #513,Heart Health,291,151,Medium Risk
+Gliclazide Syrup #1512,Diabetes Care,291,152,Medium Risk
+Baby Syrup 10mg #1831,Baby Care,294,161,Medium Risk
+Throat Relief 1000mg #1507,Cold and Flu,295,166,Medium Risk
+Omega 3 Drops #1190,Vitamins,295,157,Medium Risk

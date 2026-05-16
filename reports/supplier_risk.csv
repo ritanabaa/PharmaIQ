@@ -1,0 +1,21 @@
+SupplierName,Country,AverageDelayDays,NumberOfProducts,TotalStockManaged,SupplierRisk
+LifeMed Distribution,Egypt,13,79,19320,High Delay Risk
+Eastern Pharma Logistics,Turkey,12,98,21184,High Delay Risk
+VitalCure Logistics,India,11,99,26666,High Delay Risk
+SafeDose Logistics,Turkey,10,95,21196,High Delay Risk
+BioMed Exporters,France,10,121,31463,High Delay Risk
+CareSource Pharma,UAE,9,111,26141,Medium Delay Risk
+NextGen Pharma Supply,Belgium,8,100,24774,Medium Delay Risk
+PrimeLife Medical,UK,8,88,19678,Medium Delay Risk
+Global Pharma Distributors,USA,7,104,24990,Medium Delay Risk
+EuroHealth Distribution,Austria,7,100,25723,Medium Delay Risk
+Trusted Health Supply,Jordan,6,111,24768,Medium Delay Risk
+NovaCare Distribution,Italy,6,97,21575,Medium Delay Risk
+MedLine Europe,Spain,5,105,22918,Low Delay Risk
+Wellness Pharma Group,Netherlands,5,96,22374,Low Delay Risk
+PharmaLink Global,Canada,4,98,24758,Low Delay Risk
+MediSupply International,Germany,4,97,21916,Low Delay Risk
+AlphaCare Medical,Switzerland,3,97,20367,Low Delay Risk
+HealthBridge Suppliers,Lebanon,3,110,27402,Low Delay Risk
+SmartMed Importers,Lebanon,2,86,19496,Low Delay Risk
+Cedar Medical Supply,Lebanon,2,108,25814,Low Delay Risk

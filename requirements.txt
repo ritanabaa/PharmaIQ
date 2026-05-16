@@ -1,0 +1,5 @@
+pandas
+pyodbc
+matplotlib
+scikit-learn
+requests
